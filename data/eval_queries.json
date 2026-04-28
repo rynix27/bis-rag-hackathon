@@ -1,0 +1,14 @@
+[
+  {
+    "query": "I produce structural concrete elements using crushed aggregates and reinforced concrete design.",
+    "expected_standard_ids": ["IS 383:2016", "IS 456:2000"]
+  },
+  {
+    "query": "Our plant manufactures ordinary Portland cement and needs compliance checks for strength and setting time.",
+    "expected_standard_ids": ["IS 269:2015"]
+  },
+  {
+    "query": "I make hot rolled structural steel sections for building frames.",
+    "expected_standard_ids": ["IS 2062:2011"]
+  }
+]
